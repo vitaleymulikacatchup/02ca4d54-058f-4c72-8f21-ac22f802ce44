@@ -10,13 +10,13 @@ import { ChefHat } from "lucide-react";
 export default function MenuPage() {
   const menuItems = [
     {
-      id: "1",      name: "Pad Thai",      price: "$16.95",      imageSrc: "http://img.b2bpic.net/free-photo/stir-noodles-fry-green-chinese_1203-5877.jpg",      imageAlt: "Pad Thai - Stir-fried noodles"
+      id: "1",      name: "Pad Thai",      price: "$16.95",      imageSrc: "http://img.b2bpic.net/free-photo/stir-noodles-fry-green-chinese_1203-5877.jpg?_wi=2",      imageAlt: "Pad Thai - Stir-fried noodles"
     },
     {
-      id: "2",      name: "Green Curry",      price: "$18.95",      imageSrc: "http://img.b2bpic.net/free-photo/curry-pork-spicy_1388-222.jpg",      imageAlt: "Green Curry with chicken"
+      id: "2",      name: "Green Curry",      price: "$18.95",      imageSrc: "http://img.b2bpic.net/free-photo/curry-pork-spicy_1388-222.jpg?_wi=2",      imageAlt: "Green Curry with chicken"
     },
     {
-      id: "3",      name: "Tom Yum Soup",      price: "$14.95",      imageSrc: "http://img.b2bpic.net/free-photo/tom-yum-kung-thai-hot-spicy-soup-shrimp-with-lemon-grass-lemon-galangal-chilli-wooden-table-thailand-food_1150-21062.jpg",      imageAlt: "Tom Yum - Hot and sour soup"
+      id: "3",      name: "Tom Yum Soup",      price: "$14.95",      imageSrc: "http://img.b2bpic.net/free-photo/tom-yum-kung-thai-hot-spicy-soup-shrimp-with-lemon-grass-lemon-galangal-chilli-wooden-table-thailand-food_1150-21062.jpg?_wi=2",      imageAlt: "Tom Yum - Hot and sour soup"
     },
     {
       id: "4",      name: "Pad Krapow Moo",      price: "$17.95",      imageSrc: "http://img.b2bpic.net/free-photo/stir-fried-meat-with-basil-leaves-thai-food_1203-5877.jpg",      imageAlt: "Pad Krapow Moo - Basil pork stir-fry"
