@@ -4,12 +4,10 @@ import "./globals.css";
 import "./styles/variables.css";
 import "./styles/base.css";
 
-const inter = Inter({
-  variable: "--font-inter",  subsets: ["latin"],
-});
+const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Baan Mu - Authentic Thai Cuisine",  description: "Experience authentic Thai cuisine at Baan Mu in San Francisco"};
+  title: "Baan Mu - Authentic Thai Cuisine",  description: "Discover authentic Thai cuisine at Baan Mu in San Francisco"};
 
 export default function RootLayout({
   children,
@@ -18,7 +16,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className={inter.variable}>{children}
+      <body className={inter.className}>{children}
         <script
           dangerouslySetInnerHTML={{
             __html: `
