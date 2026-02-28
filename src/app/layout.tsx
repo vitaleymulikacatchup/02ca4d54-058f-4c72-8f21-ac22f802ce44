@@ -1,53 +1,24 @@
 import type { Metadata } from "next";
-import { Montserrat } from "next/font/google";
 import { Inter } from "next/font/google";
 import "./globals.css";
-import { ServiceWrapper } from "@/components/ServiceWrapper";
-import Tag from "@/tag/Tag";
-
-const montserrat = Montserrat({
-  variable: "--font-montserrat",  subsets: ["latin"],
-});
+import "./styles/variables.css";
+import "./styles/base.css";
 
 const inter = Inter({
   variable: "--font-inter",  subsets: ["latin"],
 });
 
 export const metadata: Metadata = {
-  title: "Baan Mu - Authentic Thai Restaurant in San Francisco",  description: "Discover authentic Thai cuisine at Baan Mu in San Francisco. Fresh ingredients, traditional recipes, and warm hospitality. Reserve your table today.",  keywords: "thai restaurant San Francisco, authentic thai food, pad thai, green curry, thai cuisine, fine dining",  metadataBase: new URL("https://baanmu.com"),
-  alternates: {
-    canonical: "https://baanmu.com"
-  },
-  openGraph: {
-    title: "Baan Mu - Authentic Thai Restaurant in San Francisco",    description: "Experience bold flavors and warm hospitality at Baan Mu. The best Thai restaurant in San Francisco with traditional recipes and fresh ingredients.",    url: "https://baanmu.com",    siteName: "Baan Mu",    type: "website",    images: [
-      {
-        url: "http://img.b2bpic.net/free-photo/medium-fried-pieces-meat-fried-onions_140725-3560.jpg",        alt: "Baan Mu Restaurant"
-      }
-    ]
-  },
-  twitter: {
-    card: "summary_large_image",    title: "Baan Mu - Authentic Thai Restaurant in San Francisco",    description: "Experience authentic Thai cuisine in the heart of San Francisco. Discover our signature dishes and warm hospitality.",    images: ["http://img.b2bpic.net/free-photo/medium-fried-pieces-meat-fried-onions_140725-3560.jpg"]
-  },
-  robots: {
-    index: true,
-    follow: true
-  }
-};
+  title: "Baan Mu - Authentic Thai Cuisine",  description: "Experience authentic Thai cuisine at Baan Mu in San Francisco"};
 
 export default function RootLayout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
+}) {
   return (
-    <html lang="en" suppressHydrationWarning>
-      <ServiceWrapper>
-        <body
-          className={`${montserrat.variable} ${inter.variable} antialiased`}
-        >
-          <Tag />
-          {children}
-        
+    <html lang="en">
+      <body className={inter.variable}>{children}
         <script
           dangerouslySetInnerHTML={{
             __html: `
@@ -1415,7 +1386,6 @@ export default function RootLayout({
           }}
         />
       </body>
-      </ServiceWrapper>
     </html>
   );
 }
