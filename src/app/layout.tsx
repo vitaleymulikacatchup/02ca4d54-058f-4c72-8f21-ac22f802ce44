@@ -1,15 +1,7 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
-import "./globals.css";
-import "./styles/variables.css";
-import "./styles/base.css";
-
-const inter = Inter({
-  variable: "--font-inter",  subsets: ["latin"],
-});
 
 export const metadata: Metadata = {
-  title: "Baan Mu - Authentic Thai Cuisine",  description: "Experience authentic Thai cuisine at Baan Mu in San Francisco"};
+  title: "Baan Mu - Thai Restaurant",  description: "Authentic Thai cuisine at Baan Mu"};
 
 export default function RootLayout({
   children,
@@ -18,7 +10,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className={inter.variable}>{children}
+      <body>{children}
         <script
           dangerouslySetInnerHTML={{
             __html: `
