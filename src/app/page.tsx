@@ -34,7 +34,8 @@ export default function LandingPage() {
             { name: "Menu", id: "products" },
             { name: "About", id: "about" },
             { name: "Reviews", id: "testimonial" },
-            { name: "Contact", id: "contact" }
+            { name: "Contact", id: "contact" },
+            { name: "Menu Page", id: "/menu" }
           ]}
           button={{
             text: "Reserve Now",            href: "https://www.opentable.com"
@@ -98,7 +99,7 @@ export default function LandingPage() {
           gridVariant="three-columns-all-equal-width"
           animationType="slide-up"
           buttons={[
-            { text: "View Full Menu", href: "#" }
+            { text: "View Full Menu", href: "/menu" }
           ]}
           buttonAnimation="slide-up"
         />
