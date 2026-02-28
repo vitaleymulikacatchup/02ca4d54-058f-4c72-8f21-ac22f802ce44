@@ -31,7 +31,7 @@ export default function LandingPage() {
         <NavbarLayoutFloatingInline
           brandName="Baan Mu"
           navItems={[
-            { name: "Menu", id: "products" },
+            { name: "Menu", id: "/menu" },
             { name: "About", id: "about" },
             { name: "Reviews", id: "testimonial" },
             { name: "Contact", id: "contact" }
@@ -55,7 +55,7 @@ export default function LandingPage() {
           mediaAnimation="blur-reveal"
           buttons={[
             { text: "Reserve a Table", href: "https://www.opentable.com" },
-            { text: "View Menu", href: "#products" }
+            { text: "View Menu", href: "/menu" }
           ]}
           buttonAnimation="slide-up"
         />
@@ -98,7 +98,7 @@ export default function LandingPage() {
           gridVariant="three-columns-all-equal-width"
           animationType="slide-up"
           buttons={[
-            { text: "View Full Menu", href: "#" }
+            { text: "View Full Menu", href: "/menu" }
           ]}
           buttonAnimation="slide-up"
         />
