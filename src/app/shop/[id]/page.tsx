@@ -94,6 +94,7 @@ function ProductPageContent({ params }: ProductPageProps) {
                         brandName="Baan Mu"
                         navItems={[
                             {"name":"Home","id":"/"},
+                            {"name":"Menu","id":"/menu"},
                             {"name":"Shop","id":"/shop"}
                         ]}
                         button={{ text: "Cart", onClick: () => setCartOpen(true) }}
@@ -134,6 +135,7 @@ function ProductPageContent({ params }: ProductPageProps) {
                             brandName="Baan Mu"
                             navItems={[
                                 {"name":"Home","id":"/"},
+                                {"name":"Menu","id":"/menu"},
                                 {"name":"Shop","id":"/shop"}
                             ]}
                             button={{ text: "Cart", onClick: () => setCartOpen(true) }}
@@ -181,6 +183,7 @@ function ProductPageContent({ params }: ProductPageProps) {
                     brandName="Baan Mu"
                     navItems={[
                         {"name":"Home","id":"/"},
+                        {"name":"Menu","id":"/menu"},
                         {"name":"Shop","id":"/shop"}
                     ]}
                     button={{ text: "Cart", onClick: () => setCartOpen(true) }}
