@@ -37,7 +37,6 @@ function ShopPageContent() {
                         brandName="Baan Mu"
                         navItems={[
                             {"name":"Home","id":"/"},
-                            {"name":"Menu","id":"/menu"},
                             {"name":"Shop","id":"/shop"}
                         ]}
                         button={{ text: "Cart", onClick: () => console.log("cart") }}
@@ -77,7 +76,6 @@ function ShopPageContent() {
                     brandName="Baan Mu"
                     navItems={[
                         {"name":"Home","id":"/"},
-                        {"name":"Menu","id":"/menu"},
                         {"name":"Shop","id":"/shop"}
                     ]}
                     button={{ text: "Cart", onClick: () => console.log("cart") }}
