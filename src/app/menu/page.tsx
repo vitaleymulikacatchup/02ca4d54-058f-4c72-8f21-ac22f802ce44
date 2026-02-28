@@ -1,6 +1,6 @@
 "use client"
 
-import NavbarLayoutFloatingInline from '@/components/navbar/NavbarLayoutFloatingInline';
+import NavbarLayoutFloatingOverlay from '@/components/navbar/NavbarLayoutFloatingOverlay/NavbarLayoutFloatingOverlay';
 import ProductCardOne from '@/components/sections/product/ProductCardOne';
 import FooterLogoReveal from '@/components/sections/footer/FooterLogoReveal';
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
@@ -21,11 +21,12 @@ export default function MenuPage() {
       headingFontWeight="semibold"
     >
       <div id="nav" data-section="nav">
-        <NavbarLayoutFloatingInline
+        <NavbarLayoutFloatingOverlay
           brandName="Baan Mu"
           navItems={[
             { name: "Home", id: "/" },
             { name: "Menu", id: "/menu" },
+            { name: "Gallery", id: "#gallery" },
             { name: "Contact", id: "contact" }
           ]}
           button={{
