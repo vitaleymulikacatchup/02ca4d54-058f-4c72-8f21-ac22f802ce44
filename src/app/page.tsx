@@ -11,7 +11,7 @@ import FeatureCardSixteen from '@/components/sections/feature/FeatureCardSixteen
 import ContactText from '@/components/sections/contact/ContactText';
 import FooterLogoReveal from '@/components/sections/footer/FooterLogoReveal';
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
-import { Sparkles, Heart, ChefHat } from "lucide-react";
+import { Sparkles, Heart, ChefHat, Users } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -58,6 +58,13 @@ export default function LandingPage() {
             { text: "View Menu", href: "/menu" }
           ]}
           buttonAnimation="slide-up"
+          marqueeItems={[
+            {
+              icon: Users,
+              text: "Trusted by over 2000 customers"
+            }
+          ]}
+          showMarqueeCard={true}
         />
       </div>
 
