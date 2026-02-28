@@ -60,7 +60,7 @@ export default function LandingPage() {
           buttonAnimation="slide-up"
           marqueeItems={[
             {
-              icon: Users,
+              type: "text-icon",              icon: Users,
               text: "Trusted by over 2000 customers"
             }
           ]}
