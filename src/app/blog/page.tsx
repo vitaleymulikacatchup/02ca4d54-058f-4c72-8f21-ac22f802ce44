@@ -29,7 +29,7 @@ export default function BlogPage() {
                         brandName="Baan Mu"
                         navItems={[
                             { name: "Home", id: "/" },
-                            { name: "Menu", id: "products" },
+                            { name: "Menu", id: "/menu" },
                             { name: "About", id: "about" },
                             { name: "Reviews", id: "testimonial" },
                             { name: "Contact", id: "contact" }
